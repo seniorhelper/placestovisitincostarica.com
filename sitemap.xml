@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://placestovisitincostarica.com/</loc>
-    <lastmod>2026-10-09</lastmod>
-  </url>
-  <url>
-    <loc>https://placestovisitincostarica.com/sitemap.html</loc>
-    <lastmod>2026-10-09</lastmod>
-  </url>
-  <url><loc>https://placestovisitincostarica.com/about/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://placestovisitincostarica.com/contact/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://placestovisitincostarica.com/privacy/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/costa-rica-national-park-tickets/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/costa-rica-itinerary-10-days/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/best-time-to-visit-costa-rica/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/la-fortuna-arenal/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/about/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/contact/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://placestovisitincostarica.com/privacy/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
